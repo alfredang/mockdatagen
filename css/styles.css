@@ -637,6 +637,29 @@ textarea.input {
 }
 
 /* ============================================
+   Footer
+   ============================================ */
+.site-footer {
+  text-align: center;
+  padding: 24px;
+  margin-top: 12px;
+  border-top: 1px solid var(--border-primary);
+  color: var(--text-muted);
+  font-size: 0.825rem;
+}
+
+.site-footer a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.site-footer a:hover {
+  color: var(--accent-primary-hover);
+  text-decoration: underline;
+}
+
+/* ============================================
    Utility
    ============================================ */
 .text-muted {
